@@ -3,7 +3,7 @@ import numpy as np
 arr = np.array([1, 3, 5, 7, 11, 13, 17, 19, 23, 29])
 
 
-# 'nditer()': is used to iterate over numpy arrays, returns elements only. it iterates over all elements regarless how many dimensions it has.
+# 'nditer()': is used to iterate over numpy arrays, returns elements only. it iterates over all elements regardless how many dimensions it has.
 for i in np.nditer(arr):
     print(i, end=" ")
 
