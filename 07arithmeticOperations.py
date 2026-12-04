@@ -15,6 +15,11 @@ print(x * y)
 # Division
 print(x/y)
 
-# Exponent
+# Integer Division (rounds up values)
+print(x//y)
 
+# Modulus (remainder)
+print(x%y)
 
+# Exponent (power)
+print(x**y)
